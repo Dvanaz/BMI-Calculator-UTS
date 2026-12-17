@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FAFC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <ImageView
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:src="@drawable/logo_bmi"
+            android:scaleType="fitCenter"
+            android:contentDescription="Logo BMI"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BMI CALCULATOR"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#172554"
+            android:layout_marginTop="15dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hitung indeks massa tubuh Anda"
+            android:textSize="14sp"
+            android:textColor="#64748B"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="30dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Berat Badan (kg)"
+            android:textColor="#172554"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/etWeight"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Contoh: 60"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:backgroundTint="#2563EB"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="22dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tinggi Badan (cm)"
+            android:textColor="#172554"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/etHeight"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Contoh: 165"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:backgroundTint="#2563EB"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="25dp"/>
+
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="HITUNG BMI"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#2563EB"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HASIL PERHITUNGAN"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#172554"
+            android:layout_marginTop="30dp"/>
+
+        <TextView
+            android:id="@+id/tvBMI"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="--"
+            android:textSize="42sp"
+            android:textStyle="bold"
+            android:textColor="#2563EB"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:id="@+id/tvCategory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kategori: --"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#172554"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/tvDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Masukkan berat dan tinggi badan untuk melihat hasil."
+            android:textSize="14sp"
+            android:textColor="#64748B"
+            android:gravity="center"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="25dp"/>
+
+        <Button
+            android:id="@+id/btnResetBMI"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="RESET"
+            android:textColor="#172554"
+            android:backgroundTint="#DBEAFE"/>
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="KEMBALI"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#64748B"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+</ScrollView>

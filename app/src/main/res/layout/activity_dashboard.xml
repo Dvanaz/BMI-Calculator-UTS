@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FAFC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <ImageView
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:src="@drawable/logo_bmi"
+            android:scaleType="fitCenter"
+            android:layout_marginTop="45dp"
+            android:contentDescription="Logo BMI"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome to BMI Calculator"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="#172554"
+            android:gravity="center"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/tvWelcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selamat datang!"
+            android:textSize="16sp"
+            android:textColor="#64748B"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hitung indeks massa tubuh Anda dengan mudah dan ketahui kategori berat badan berdasarkan tinggi dan berat badan."
+            android:textSize="15sp"
+            android:textColor="#475569"
+            android:gravity="center"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="35dp"/>
+
+        <Button
+            android:id="@+id/btnStartBMI"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="MULAI HITUNG BMI"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2563EB"/>
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="LOGOUT"
+            android:textColor="#172554"
+            android:backgroundTint="#DBEAFE"
+            android:layout_marginTop="15dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
