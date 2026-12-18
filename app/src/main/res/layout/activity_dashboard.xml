@@ -58,6 +58,16 @@
             android:backgroundTint="#2563EB"/>
 
         <Button
+            android:id="@+id/btnHistory"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="LIHAT RIWAYAT BMI"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#0F766E"
+            android:layout_marginTop="15dp"
+            android:visibility="gone"/>
+
+        <Button
             android:id="@+id/btnLogout"
             android:layout_width="match_parent"
             android:layout_height="55dp"
